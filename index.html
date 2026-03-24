@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Calculadora - Practica</h2>
+        
+        <input type="text" id="val1" placeholder="Ingresa el primer numero">
+        <input type="text" id="val2" placeholder="Ingresa el segundo numero">
+        
+        <select id="operacion">
+            <option value="">Seleccione operacion</option>
+            <option value="suma">Suma</option>
+            <option value="resta">Resta</option>
+            <option value="multiplicacion">Multiplicacion</option>
+            <option value="division">División</option>
+        </select>
+
+        <button id="btnCalcular">Calcular</button>
+
+        <div id="resultado" class="mensaje"></div>
+        
+        <h3>Historial de Operaciones</h3>
+        <ul id="historial"></ul>
+    </div>
+
+    <script src="errores.js"></script>
+</body>
+</html>
